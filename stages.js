@@ -3,9 +3,9 @@ import http from 'k6/http'
 
 export const options = {
     stages: [
-        { duration: '60s', target: 10 },
-        { duration: '120s', target: 10 },
-        { duration: '60s', target: 0 }
+        { duration: '10s', target: 10 },
+        { duration: '10s', target: 10 },
+        { duration: '10s', target: 0 }
 
     ]
 }
